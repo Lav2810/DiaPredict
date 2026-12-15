@@ -1,0 +1,37 @@
+{
+    "training_date": "2026-08-09T16:14:24.834922",
+    "raw_total_rows": 100000,
+    "duplicate_rows_dropped": 3854,
+    "cleaned_rows": 96146,
+    "selected_model": "XGBoost",
+    "features": {
+        "categorical": [
+            "gender",
+            "smoking_history"
+        ],
+        "numerical": [
+            "age",
+            "hypertension",
+            "heart_disease",
+            "bmi",
+            "HbA1c_level",
+            "blood_glucose_level"
+        ]
+    },
+    "categorical_values": {
+        "gender": [
+            "Female",
+            "Male",
+            "Other"
+        ],
+        "smoking_history": [
+            "never",
+            "No Info",
+            "current",
+            "former",
+            "ever",
+            "not current"
+        ]
+    },
+    "selection_criteria": "Primary: ROC-AUC, Secondary: F1 Score, Tertiary: Recall"
+}
